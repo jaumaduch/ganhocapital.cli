@@ -1,0 +1,15 @@
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\bin\Debug\net8.0\GanhoCapital.Application.deps.json
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\bin\Debug\net8.0\GanhoCapital.Application.dll
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\bin\Debug\net8.0\GanhoCapital.Application.pdb
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\bin\Debug\net8.0\GanhoCapital.Domain.dll
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\bin\Debug\net8.0\GanhoCapital.Domain.pdb
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.csproj.AssemblyReference.cache
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.AssemblyInfoInputs.cache
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.AssemblyInfo.cs
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.csproj.CoreCompileInputs.cache
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCap.6C1DEA19.Up2Date
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.dll
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\refint\GanhoCapital.Application.dll
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\GanhoCapital.Application.pdb
+E:\Repositorios\GanhoCapital\src\Application\GanhoCapital.Application\obj\Debug\net8.0\ref\GanhoCapital.Application.dll

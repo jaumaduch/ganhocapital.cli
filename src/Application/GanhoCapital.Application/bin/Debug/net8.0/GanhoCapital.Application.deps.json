@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GanhoCapital.Application/1.0.0": {
+        "dependencies": {
+          "GanhoCapital.Domain": "1.0.0"
+        },
+        "runtime": {
+          "GanhoCapital.Application.dll": {}
+        }
+      },
+      "GanhoCapital.Domain/1.0.0": {
+        "runtime": {
+          "GanhoCapital.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GanhoCapital.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GanhoCapital.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\bin\Debug\net8.0\GanhoCapital.Domain.deps.json
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\bin\Debug\net8.0\GanhoCapital.Domain.dll
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\bin\Debug\net8.0\GanhoCapital.Domain.pdb
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\GanhoCapital.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\GanhoCapital.Domain.AssemblyInfoInputs.cache
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\GanhoCapital.Domain.AssemblyInfo.cs
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\GanhoCapital.Domain.csproj.CoreCompileInputs.cache
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\GanhoCapital.Domain.dll
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\refint\GanhoCapital.Domain.dll
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\GanhoCapital.Domain.pdb
+E:\Repositorios\GanhoCapital\src\Domain\GanhoCapital.Domain\obj\Debug\net8.0\ref\GanhoCapital.Domain.dll

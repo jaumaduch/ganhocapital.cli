@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "GanhoCapital.CLI": {
+      "commandName": "Project",
+      "commandLineArgs": "input.txt"
+    }
+  }
+}
